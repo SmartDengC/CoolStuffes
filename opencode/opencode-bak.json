@@ -1,0 +1,159 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugin": ["@dietrichgebert/ponytail"],
+  "provider": {
+    "mimo": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "MiMo",
+      "options": {
+        "baseURL": "https://api.xiaomimimo.com/v1",
+        "apiKey": ""
+      },
+      "models": {
+        "mimo-v2.5-pro": {
+          "name": "mimo-v2.5-pro",
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          }
+        },
+        "mimo-v2.5": {
+          "name": "mimo-v2.5",
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          }
+        }
+      }
+    },
+    "ys-aliyun": {
+      "name": "ys-aliyun",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://ds.ai-paas.com:15000/api/v1/",
+        "apiKey": ""
+      },
+      "models": {
+        "kimi-k2.5": {
+          "name": "kimi-k2.5"
+        },
+        "kimi-k2.6": {
+          "name": "kimi-k2.6"
+        },
+        "glm-5.1": {
+          "name": "glm-5.1",
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 4096
+          }
+        },
+        "glm-5.3": {
+          "name": "glm-5.3",
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 4096
+          }
+        }
+      }
+    },
+    "ys-aliyun-dc": {
+      "name": "ys-aliyun-dc",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://ds.ai-paas.com:15000/api/v1/",
+        "apiKey": ""
+      },
+      "models": {
+        "kimi-k2.5": {
+          "name": "kimi-k2.5"
+        },
+        "kimi-k2.6": {
+          "name": "kimi-k2.6"
+        },
+        "glm-5.1": {
+          "name": "glm-5.1",
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 4096
+          }
+        },
+        "glm-5.3": {
+          "name": "glm-5.3",
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image", "pdf"]
+          },
+          "limit": {
+            "context": 128000,
+            "output": 4096
+          }
+        }
+      }
+    },
+    "ys-zipu": {
+      "name": "ys-zipu",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://ds.ai-paas.com:15000/api/v1/",
+        "apiKey": ""
+      },
+      "models": {
+        "glm-5.1": {
+          "name": "glm-5.1"
+        }
+      }
+    },
+    "ys-tly": {
+      "name": "ys-tly",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://127.0.0.1:19999/api/v1/",
+        "apiKey": ""
+      },
+      "models": {
+        "ys-q2.0-122B-Instruct": { "name": "ys-q2.0-122B-Instruct" },
+        "ys-d2.0-70B-Instruct": { "name": "ys-d2.0-70B-Instruct" },
+        "ys-q2.0-27B-edge": { "name": "ys-q2.0-27B-edge" },
+        "ys-q2.0-9B-edge": { "name": "ys-q2.0-9B-edge" },
+        "ys-d2.0-32B-edge": { "name": "ys-d2.0-32B-edge" },
+        "ys-d2.0-7B-edge": { "name": "ys-d2.0-7B-edge" },
+        "kimi-k3": { "name": "kimi-k3" }
+      }
+    }
+  },
+
+  "disabled_providers": [],
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": ["/Users/dengc4r/.local/bin/browse", "mcp"],
+        "cwd": "/Users/dengc4r",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}
