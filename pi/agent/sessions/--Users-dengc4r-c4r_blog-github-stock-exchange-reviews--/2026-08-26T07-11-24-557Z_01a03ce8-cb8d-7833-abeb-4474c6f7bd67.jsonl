@@ -1,0 +1,6 @@
+{"type":"session","version":3,"id":"01a03ce8-cb8d-7833-abeb-4474c6f7bd67","timestamp":"2026-08-26T07:11:24.557Z","cwd":"/Users/dengc4r/c4r_blog/github/stock-exchange-reviews"}
+{"type":"model_change","id":"2c4f6c8a","parentId":null,"timestamp":"2026-08-26T07:11:24.624Z","provider":"ys-tly","modelId":"kimi-k3"}
+{"type":"thinking_level_change","id":"0a303fa5","parentId":"2c4f6c8a","timestamp":"2026-08-26T07:11:24.624Z","thinkingLevel":"off"}
+{"type":"model_change","id":"4a2e8dd3","parentId":"0a303fa5","timestamp":"2026-08-26T07:11:28.568Z","provider":"ys-aliyun","modelId":"glm-5.1"}
+{"type":"message","id":"84638388","parentId":"4a2e8dd3","timestamp":"2026-08-26T07:11:30.267Z","message":{"role":"user","content":[{"type":"text","text":"HI"}],"timestamp":1787728290263}}
+{"type":"message","id":"526d1899","parentId":"84638388","timestamp":"2026-08-26T07:11:31.704Z","message":{"role":"assistant","content":[{"type":"text","text":"Hi! 👋 How can I help you today?"}],"api":"openai-completions","provider":"ys-aliyun","model":"glm-5.1","usage":{"input":6505,"output":13,"cacheRead":0,"cacheWrite":0,"reasoning":0,"totalTokens":6518,"cost":{"input":0,"output":0,"cacheRead":0,"cacheWrite":0,"total":0}},"stopReason":"stop","timestamp":1787728290282,"responseId":"chatcmpl-b6fb794f-64a6-97e0-b0b2-8fc0ca29c660","rawStopReason":"stop"}}
