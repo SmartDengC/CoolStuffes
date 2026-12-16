@@ -3,7 +3,7 @@
     "ys-tly": {
       "baseUrl": "http://ds.ai-paas.com:15000/api/v1/",
       "api": "openai-completions",
-      "apiKey": "",
+      "apiKey": "$YS_TLY_API_KEY",
       "models": [
         {
           "id": "kimi-k3",
@@ -26,7 +26,7 @@
     "ys-aliyun": {
       "baseUrl": "http://ds.ai-paas.com:15000/api/v1/",
       "api": "openai-completions",
-      "apiKey": "",
+      "apiKey": "$YS_ALIYUN_API_KEY",
       "models": [
         {
           "id": "glm-5.1",
